@@ -6,6 +6,8 @@ TPAC 2024 23-27 September 2024 in Anaheim, CA, USA & online [About W3C TPAC | Ne
 
 W3C IACG 2024 Annual Meeting: https://www.w3.org/events/meetings/62b1a029-c214-4bbe-8ee0-7d16729e08e3/
 
+IACG Meeting Minutes: https://github.com/w3c-cg/iacg/wiki/W3C-IACG-Information-Architecture-Community-Group-Wiki-Meeting-Minutes
+
 
 
 
